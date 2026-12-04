@@ -7,7 +7,7 @@ De volledige lijst vind je online via deze link: [Erkenningen Regionale Televisi
 
 - Regionale Omroep Oost-Brabant [ROBtv](https://www.robtv.be)
 - AVS Oost-Vlaamse Televisie [AVS](https://www.avs.be)
-- Antwerpse Televisie [ATV](https://www.atv.be)
+- Antwerpse Televisie [ATV](https://atv.be)
 - FOCUS-WTV [Focus-WTV](https://www.focus-wtv.be)
 - TV Kempen en Mechelen  [RTV](https://www.rtv.be)
 - Tele-Visie-Limburg [TVL](https://www.tvl.be)
