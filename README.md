@@ -1,6 +1,6 @@
 # RegioTV
 
-Deze playlists bevatten alle streams van de Vlaamse Regionele televisiestations.
+De playlist regiotv.m3u8 bevat alle streams van de Vlaamse Regionele televisiestations.
 
 De volledige lijst vind je online via deze link: [Erkenningen Regionale Televisieomroepen](https://www.vlaanderen.be/cjm/nl/media/erkenningen-media/erkenningen-regionale-televisieomroepen)
 
